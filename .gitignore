@@ -1,0 +1,11 @@
+backend/.m2-local/
+backend/target/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/playwright-report/
+frontend/test-results/
+*.log
+.DS_Store
+*.png
+*.svg

@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+:root { color-scheme: dark; font-family:'DM Sans', system-ui, sans-serif; background:#09111c; color:#f3f7fb; }
+* { box-sizing:border-box; }
+body { margin:0; background:radial-gradient(circle at 80% 0%, #15304a 0, #09111c 38rem); }

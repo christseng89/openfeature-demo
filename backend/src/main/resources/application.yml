@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: openfeature-lc-demo
+
+app:
+  cors-origins: http://127.0.0.1:4300,http://localhost:4200
